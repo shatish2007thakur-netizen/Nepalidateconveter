@@ -4,7 +4,7 @@ import nepali_datetime
 
 # Set up page configurations
 st.set_page_config(
-    page_title="Nepali Date Converter and & Calculator",
+    page_title="Nepali Date Converter & Calculator",
     page_icon="📅",
     layout="centered"
 )
@@ -16,7 +16,7 @@ st.write("---")
 
 # Mode Selection
 mode = st.radio(
-    "Select Conversion Mode:",
+    "Select Conversion Mode Here:",
     ("AD to BS (Gregorian to Bikram Sambat)", "BS to AD (Bikram Sambat to Gregorian)")
 )
 
