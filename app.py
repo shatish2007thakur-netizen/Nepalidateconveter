@@ -4,7 +4,7 @@ import nepali_datetime
 
 # Set up page configurations
 st.set_page_config(
-    page_title="Nepali Date Converter & Age Calculator",
+    page_title="Nepali Date Converter and Age Calculator",
     page_icon="📅",
     layout="centered"
 )
